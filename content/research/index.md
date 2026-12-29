@@ -3,6 +3,7 @@ title: "Research"
 layout: "simple"
 ---
 
+{{< loopvideo src="videos/ARMSinsituSm_cropped.mp4" caption="Autonomous Reef Monitoring Structure (ARMS) in situ" >}}
 {{% qa q="What drives community composition and connectivity across patchy mesophotic habitats?" %}}
 The Flower Garden Banks National Marine Sanctuary in the Gulf of Mexico hosts a network of isolated reef banks that serve as critical habitat for diverse marine communities. These mesophotic reefs are biodiversity hotspots on an otherwise homogeneous seafloor, yet they remain vulnerable to oil and gas exploration and commercial fishing.
 
@@ -15,8 +16,9 @@ This work was funded by NOAA, in collaboration with the Smithsonian Institution'
 <span class="lbl">NOAA Project Info:</span> [NOAA National Centers for Coastal Ocean Science Competitive Research Program and Office of Ocean Exploration - ConnectivitY of CoraL Ecosystems (CYCLE) in the Northwestern Gulf of Mexico](https://oceanexplorer.noaa.gov/expedition-feature/19coral-connectivity-gomex-background-coral-connectivity/)
 {{% /qa %}}
 
+{{< loopvideo src="videos/coralsSIO_cropped.mp4" caption="Mesophotic octocorals" >}}
 {{% qa q="What is the genetic connectivity between these isolated populations?" %}}
-Zooming in on a single habitat-forming species, the octocoral *Swiftia exserta*, population genomic analysis revealed an east-west structure across the Northwestern Gulf of Mexico, suggesting the banks function as stepping stones linked by ocean currents. In collaboration with physical oceanographers at Georgia Institute of Technology, dispersal models showed how currents create corridors between some banks and barriers between others, identifying which banks act as source populations supplying larvae to the rest of the network. Together with the community-level survey, this gives a comprehensive picture of what structures these reefs, at the ecosystem level and at the population level. But explaining that pattern required going a level deeper, to the organism itself...
+Narrowing in on a single habitat-forming species, the octocoral *Swiftia exserta*, population genomic analysis revealed an east-west structure across the Northwestern Gulf of Mexico, suggesting the banks function as stepping stones linked by ocean currents. In collaboration with physical oceanographers at Georgia Institute of Technology, dispersal models showed how currents create corridors between some banks and barriers between others, identifying which banks act as source populations supplying larvae to the rest of the network. Together with the community-level survey, this gives a comprehensive picture of what structures these reefs, at the ecosystem level and at the population level. But explaining that pattern required going a level deeper, to the organism itself...
 
 <span class="lbl">Preprint:</span> [Stepping-stone population structure and widespread clonality of the mesophotic octocoral *Swiftia exserta* in the Warm Temperate Northwest Atlantic](https://doi.org/10.64898/2026.09.01.748044)
 
@@ -29,6 +31,7 @@ Population genetic data revealed something unexpected: evidence of both sexual r
 <span class="lbl">NOAA Project Info:</span> [Mesophotic and Deep Benthic Communities - Coral Propagation Technique Development](https://www.fisheries.noaa.gov/southeast/habitat-conservation/mesophotic-and-deep-benthic-communities-restoration)
 {{% /qa %}}
 
+{{< loopvideo src="videos/erpARMSsm_cropped.mp4" caption="ARMS at the East Pacific Rise" >}}
 {{% qa q="Can we use eDNA and ARMS techniques to assess hydrothermal vent communities?" %}}
 During my first research expedition, [we discovered an active off-axis hydrothermal vent field 750m east of the East Pacific Rise Axis at 9º 50'N](https://www.pnas.org/doi/10.1073/pnas.2205602119). This site likely avoided lava flows from the 2005-2006 eruption, potentially serving as a critical larval source for recovering on-axis vents.
 

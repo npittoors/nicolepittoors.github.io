@@ -52,7 +52,7 @@ body { overflow-x: clip; }
 .home-main p:nth-of-type(3) { font-size: 1.3rem; line-height: 1.7; font-weight: 400; color: rgb(var(--color-neutral)); }
 
 /* Coral banner runs edge to edge across the bottom */
-.home-banner { width: 100vw; margin: 3rem 0 0 calc(50% - 50vw); line-height: 0; }
+.home-banner { width: 100vw; margin: 0.5rem 0 0 calc(50% - 50vw); line-height: 0; }
 .home-banner img { width: 100%; height: auto; display: block; }
 
 /* Centered, teal menu in Jura like the Wix site */
@@ -80,3 +80,14 @@ body { overflow-x: clip; }
 .qa-a .lbl { color: rgb(var(--color-secondary-500)); }
 .research-intro { font-size: 1.2rem; line-height: 1.7; margin-bottom: 3rem; }
 @media (max-width: 860px) { .qa-row { grid-template-columns: 1fr; gap: 1rem; } .qa-q { font-size: 1.5rem !important; } .qa-a { text-align: left; } }
+
+/* ---------- Typography tuning (Jura everywhere, tighter text) ---------- */
+h1, h2, h3, h4, h5, h6, .prose h1, .prose h2, .prose h3, .prose h4 { font-family: "Jura", system-ui, sans-serif !important; }
+.prose { font-size: 1rem; line-height: 1.5; letter-spacing: 0.02em; }
+.prose p { margin-top: 0.8rem; margin-bottom: 0.8rem; }
+.prose h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 0.6rem; }
+.prose h3 { font-size: 1.2rem; margin-top: 1.4rem; margin-bottom: 0.4rem; }
+.qa-row { margin-bottom: 2.5rem; gap: 2.5rem; }
+.qa-q { font-size: 1.5rem !important; line-height: 1.25; letter-spacing: 0.02em; }
+.qa-a { font-size: 1rem; line-height: 1.5; letter-spacing: 0.02em; }
+.qa-a p { margin: 0 0 0.9rem 0; }

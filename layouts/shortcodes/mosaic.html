@@ -1,0 +1,21 @@
+{{- /* Photo mosaic. Usage: {{< mosaic dir="gallery" rows="3,2" >}}
+   Images live in a folder next to the page (content/research/gallery/). They are shown in file-name order,
+   split into rows by the counts in "rows". Every row fills the full width at an equal height. */ -}}
+{{- $dir := .Get "dir" | default "gallery" -}}
+{{- $rows := split (.Get "rows" | default "3,2") "," -}}
+{{- $imgs := sort (.Page.Resources.Match (printf "%s/*" $dir)) "Name" -}}
+{{- $i := 0 -}}
+<div class="mosaic">
+{{- range $rows }}
+  {{- $n := int (trim . " ") }}
+  <div class="mosaic-row">
+  {{- range first $n (after $i $imgs) }}
+    {{- $img := .Resize "1800x q80" }}
+    <figure style="flex: {{ div (float $img.Width) $img.Height }} 1 0">
+      <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .Title }}" loading="lazy">
+    </figure>
+  {{- end }}
+  </div>
+  {{- $i = add $i $n }}
+{{- end }}
+</div>

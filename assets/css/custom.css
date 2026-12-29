@@ -30,3 +30,53 @@ header nav, header a, .prose :where(h1,h2,h3,h4,h5,h6) {
 
 /* Looping scroll videos */
 video.scroll-video { width: 100%; height: auto; border-radius: 0.5rem; display: block; }
+
+/* ---------- Home page (matches the Wix layout) ---------- */
+body { overflow-x: clip; }
+
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: start;
+  padding-top: 1.5rem;
+}
+.home-photo { width: 12.75rem; height: 12.75rem; border-radius: 9999px; object-fit: cover; display: block; margin: 0 0 1rem 0; }
+.home-name { font-family: var(--font-body); font-weight: 500; font-size: 1.6rem; letter-spacing: 0.06em; margin: 0 0 1.2rem 0; color: rgb(var(--color-primary-500)); }
+.home-role, .home-email { font-size: 1.05rem; line-height: 1.55; letter-spacing: 0.05em; margin: 0 0 1.1rem 0; color: rgb(var(--color-neutral)); }
+
+.home-main { font-family: var(--font-body); letter-spacing: 0.04em; }
+.home-main p { margin: 0 0 1.6rem 0; }
+.home-main p:nth-of-type(1) { font-size: 2.1rem; line-height: 1.3; font-weight: 500; color: rgb(var(--color-neutral)); }
+.home-main p:nth-of-type(2) { font-size: 1.5rem; line-height: 1.55; font-weight: 400; color: rgb(var(--color-primary-400)); }
+.home-main p:nth-of-type(3) { font-size: 1.3rem; line-height: 1.7; font-weight: 400; color: rgb(var(--color-neutral)); }
+
+/* Coral banner runs edge to edge across the bottom */
+.home-banner { width: 100vw; margin: 3rem 0 0 calc(50% - 50vw); line-height: 0; }
+.home-banner img { width: 100%; height: auto; display: block; }
+
+/* Centered, teal menu in Jura like the Wix site */
+.main-menu > .ms-auto { margin-left: auto; margin-right: auto; }
+.main-menu a, .main-menu a span { font-family: var(--font-body) !important; letter-spacing: 0.08em; color: rgb(var(--color-primary-500)); }
+.main-menu a:hover { color: rgb(var(--color-secondary-500)); }
+
+@media (max-width: 860px) {
+  .home-grid { grid-template-columns: 1fr; gap: 1.5rem; text-align: center; }
+  .home-photo { margin-left: auto; margin-right: auto; }
+  .home-main p:nth-of-type(1) { font-size: 1.6rem; }
+  .home-main p:nth-of-type(2) { font-size: 1.25rem; }
+  .home-main p:nth-of-type(3) { font-size: 1.1rem; }
+}
+
+/* Hide the site title in the header (the Home link takes its place) */
+.main-menu > a.truncate { display: none; }
+
+/* ---------- Research page: question left, answer right ---------- */
+.qa-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 9fr); gap: 3rem; margin: 0 0 3.5rem 0; align-items: start; }
+.qa-q { font-family: var(--font-body); font-weight: 500; font-size: 1.9rem !important; line-height: 1.3; letter-spacing: 0.04em; margin: 0 !important; color: rgb(var(--color-secondary-500)) !important; }
+.qa-a { text-align: justify; font-size: 1.1rem; line-height: 1.75; letter-spacing: 0.03em; }
+.qa-a p { margin: 0 0 1.4rem 0; }
+.qa-a a { text-decoration: underline; }
+.qa-a .lbl { color: rgb(var(--color-secondary-500)); }
+.research-intro { font-size: 1.2rem; line-height: 1.7; margin-bottom: 3rem; }
+@media (max-width: 860px) { .qa-row { grid-template-columns: 1fr; gap: 1rem; } .qa-q { font-size: 1.5rem !important; } .qa-a { text-align: left; } }

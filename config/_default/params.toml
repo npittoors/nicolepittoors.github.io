@@ -24,7 +24,6 @@ replyByEmail = false
 disableImageOptimization = false
 disableImageOptimizationMD = false
 # enableWebP = true # convert resized images to WebP. Set to false to keep their original format
-disableTextInHeader = false
 # backgroundImageWidth = 1200
 
 # defaultBackgroundImage = "IMAGE.jpg" # used as default for background images
@@ -76,7 +75,7 @@ forgejoDefaultServer = "https://codeberg.org"
   showScrollToTop = true
 
 [homepage]
-  layout = "page" # valid options: page, profile, hero, card, background, landing, editorial, custom
+  layout = "custom" # valid options: page, profile, hero, card, background, landing, editorial, custom
   # layoutSwitcher = false # opt-in interactive preview of the built-in layouts
   #homepageImage = "IMAGE.jpg" # used in: hero, and card
   showRecent = false

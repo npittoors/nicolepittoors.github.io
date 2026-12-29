@@ -1,7 +1,17 @@
 [[main]]
+  name = "Home"
+  url = "/"
+  weight = 5
+
+[[main]]
   name = "Research"
   pageRef = "research"
   weight = 10
+
+[[main]]
+  name = "Publications"
+  pageRef = "publications"
+  weight = 15
 
 [[main]]
   name = "Illustration"
@@ -9,16 +19,6 @@
   weight = 20
 
 [[main]]
-  name = "About"
-  pageRef = "about"
-  weight = 30
-
-[[main]]
   name = "Photos"
   pageRef = "photos"
-  weight = 40
-
-[[main]]
-  name = "Dive Deeper"
-  pageRef = "dive-deeper"
-  weight = 50
+  weight = 30

@@ -3,57 +3,43 @@ title: "Research"
 layout: "simple"
 ---
 
-My research bridges molecular biology, engineering, and ecology to explore Earth's most challenging marine environments. Through highly collaborative, interdisciplinary research, I combine environmental DNA (eDNA) with RADseq and RNA sequencing to unravel the complex stories of deep-sea ecosystems.
+{{% qa q="What drives community composition and connectivity across patchy mesophotic habitats?" %}}
+The Flower Garden Banks National Marine Sanctuary in the Gulf of Mexico hosts a network of isolated reef banks that serve as critical habitat for diverse marine communities. These mesophotic reefs are biodiversity hotspots on an otherwise homogeneous seafloor, yet they remain vulnerable to oil and gas exploration and commercial fishing.
 
-## Cryptic Biodiversity of Mesophotic Reefs
+Standardized settlement structures (Autonomous Reef Monitoring Structures - ARMS) were deployed across banks and depths to capture the small, cryptic organisms that visual surveys miss, then processed using DNA metabarcoding across over 36 structures spanning 330 kilometers of seafloor. The result is one of the most comprehensive biodiversity assessments of mesophotic reef life to date, integrating eDNA, recruitment-based metabarcoding, high-resolution video, and historical records, and it has already uncovered hundreds of previously undocumented families and several new species. Multivariate analyses revealed that depth and turbidity, not geographic distance, are the strongest predictors of community composition, challenging standard assumptions about how connectivity works in marine ecosystems.
 
-Mesophotic coral reefs (30-150 meters deep) remain largely understudied due to sampling challenges. This "twilight zone" hosts rich communities of cryptobenthic invertebrates that traditional methods fail to capture: scuba diving has limited bottom time, while ROV video cannot detect small organisms hidden within reef structures.
+This work was funded by NOAA, in collaboration with the Smithsonian Institution's National Museum of Natural History and Georgia Institute of Technology.
 
-My Ph.D. research pioneers the first-ever Autonomous Reef Monitoring Structures (ARMS) deployment and recovery at mesophotic depths. Working within the Flower Garden Banks National Marine Sanctuary, I integrate these collection devices with environmental DNA (eDNA) metabarcoding to detect species too small, cryptic, or mobile for visual surveys. This approach has documented numerous taxa in the sanctuary for the first time and revealed potentially undescribed species, highlighting the unexplored diversity of these ecosystems. Results from this work also illuminate the environmental drivers of community assembly and the connectivity of patchy reef mosaics.
+<span class="lbl">Publication:</span> [Environmental filtering shapes patch dynamics across isolated mesophotic reefs, *Science Advances*](https://doi.org/10.1126/sciadv.aeg9582)
 
-By expanding the reference barcode database for mesophotic taxa, this NOAA-funded research, conducted in collaboration with the Smithsonian Institution's National Museum of Natural History, enhances our understanding of biodiversity patterns in these vulnerable ecosystems while providing critical data for conservation management.
+<span class="lbl">NOAA Project Info:</span> [NOAA National Centers for Coastal Ocean Science Competitive Research Program and Office of Ocean Exploration - ConnectivitY of CoraL Ecosystems (CYCLE) in the Northwestern Gulf of Mexico](https://oceanexplorer.noaa.gov/expedition-feature/19coral-connectivity-gomex-background-coral-connectivity/)
+{{% /qa %}}
 
-## Octocoral Population Genetics and Reproductive Biology
+{{% qa q="What is the genetic connectivity between these isolated populations?" %}}
+Zooming in on a single habitat-forming species, the octocoral *Swiftia exserta*, population genomic analysis revealed an east-west structure across the Northwestern Gulf of Mexico, suggesting the banks function as stepping stones linked by ocean currents. In collaboration with physical oceanographers at Georgia Institute of Technology, dispersal models showed how currents create corridors between some banks and barriers between others, identifying which banks act as source populations supplying larvae to the rest of the network. Together with the community-level survey, this gives a comprehensive picture of what structures these reefs, at the ecosystem level and at the population level. But explaining that pattern required going a level deeper, to the organism itself...
 
-As our understanding of mesophotic ecosystems in the Gulf has deepened, my research has evolved to combine multiple molecular approaches, including eDNA, population genomics, and transcriptomics, to examine connectivity and reproductive biology of deep-reef communities comprehensively. Using RADseq-based population genetic analyses, I investigated how Swiftia exserta populations are structured across the Northwestern Gulf of Mexico. This cross-disciplinary work, conducted in collaboration with physical oceanographers, integrates genomic data with oceanographic modeling to reveal how ocean currents create connectivity corridors between seemingly isolated mesophotic habitats.
+<span class="lbl">Preprint:</span> [Stepping-stone population structure and widespread clonality of the mesophotic octocoral *Swiftia exserta* in the Warm Temperate Northwest Atlantic](https://doi.org/10.64898/2026.09.01.748044)
 
-Complementing this landscape-scale genomic approach, I employ RNA sequencing (long read Iso-Seq) to explore the physiological mechanisms underlying octocoral reproduction. This gene expression analysis helps identify molecular markers for sex determination and reproductive timing in mesophotic octocorals - fundamental processes that remain poorly understood in deep-sea environments. By characterizing these genetic pathways, I aim to develop novel molecular markers that can quickly detect reproductive state and population health.
+<span class="lbl">NOAA Project Info:</span> [NOAA RESTORE Science Program - Population Connectivity of Deepwater Corals in the Northern Gulf of Mexico](https://restoreactscienceprogram.noaa.gov/projects/deepwater-corals)
+{{% /qa %}}
 
-This multi-omics research framework bridges scales from eDNA detection of communities to individual-level genomic and transcriptomic profiles, providing unprecedented insights into mesophotic coral reef ecology. By integrating these complementary molecular techniques, we can more accurately assess connectivity patterns, population dynamics, and vulnerability to anthropogenic disturbances, ultimately informing science-based management strategies.
+{{% qa q="What are the reproductive mechanisms that generate these patterns?" %}}
+Population genetic data revealed something unexpected: evidence of both sexual reproduction and asexual cloning within *Swiftia exserta* populations, and signs of hermaphroditism in a genus previously hypothesized to have separate sexes. PacBio Iso-Seq, long-read sequencing rarely applied to non-model marine invertebrates, is now being used to generate the first full-length transcriptomes from sexed octocoral colonies, comparing gene expression across males, females, and hermaphrodites to uncover the regulatory pathways governing gametogenesis and sex determination. This work is building the field-ready molecular tools restoration programs need to balance sex ratios and preserve genetic diversity, and it feeds directly back into the larval dispersal models from the population-level work above.
 
-## Applying eDNA to Hydrothermal Ecosystems
+<span class="lbl">NOAA Project Info:</span> [Mesophotic and Deep Benthic Communities - Coral Propagation Technique Development](https://www.fisheries.noaa.gov/southeast/habitat-conservation/mesophotic-and-deep-benthic-communities-restoration)
+{{% /qa %}}
 
+{{% qa q="Can we use eDNA and ARMS techniques to assess hydrothermal vent communities?" %}}
 During my first research expedition, [we discovered an active off-axis hydrothermal vent field 750m east of the East Pacific Rise Axis at 9º 50'N](https://www.pnas.org/doi/10.1073/pnas.2205602119). This site likely avoided lava flows from the 2005-2006 eruption, potentially serving as a critical larval source for recovering on-axis vents.
 
-My research in this system has applied innovative eDNA approaches to characterize hydrothermal vent biodiversity, where traditional exploration methods are limited by cost and accessibility. I am developing new genetic barcode markers specifically optimized for hydrothermal vent fauna that can detect the presence of vent ecosystems from water samples alone. This eDNA toolkit enables biodiversity monitoring without requiring expensive ROV deployments, democratizing deep-sea exploration and expanding our capacity to discover new vent systems.
+My research in this system has applied eDNA approaches to characterize hydrothermal vent biodiversity, where traditional exploration methods are limited by cost and accessibility. eDNA enables biodiversity monitoring without requiring expensive ROV deployments, democratizing deep-sea exploration and expanding our capacity to discover new vent systems.
 
-Through expeditions to the East Pacific Rise and Western Galápagos Spreading Center, I've deployed Autonomous Reef Monitoring Structures (ARMS) paired with eDNA metabarcoding protocols to test their efficacy in deep-sea environments. This novel integration of ARMS with eDNA represents the first application of this methodology at hydrothermal vents. I'm evaluating how this approach compares with and complements the established [Mullineaux sandwich method](https://www.pnas.org/doi/10.1073/pnas.0913187107) in characterizing vent communities.
+Through expeditions to the East Pacific Rise and Western Galápagos Spreading Center, I've deployed Autonomous Reef Monitoring Structures (ARMS) paired with eDNA metabarcoding protocols to test their efficacy in deep-sea environments. This integration of ARMS with eDNA represents the first application of this methodology at hydrothermal vents, adding a complementary tool to a suite of approaches used to characterize vent communities.
 
 A key component of this work involves expanding the reference barcode library for hydrothermal vent fauna by systematically sampling across diverse benthic habitats. This comprehensive genetic catalog will significantly enhance our ability to interpret eDNA signals from deep-sea environments, enabling rapid biodiversity assessment and ecosystem monitoring in these remote and fragile ecosystems.
 
-## Publications
-
-[Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)
-
-**Peer-Reviewed and Pre-Prints**
-
-Nicole C Pittoors, Sarah M Tweedt, Luke J McCartin, Samuel A Vohsen, Luisa Lopera, Sophia Mihalek, Jamie Lai, Kathleen M Durkin, Lee Weigt, Marissa F Nuttall, Annalisa Bracco, Christopher P Meyer, Santiago Herrera. Environmental filtering shapes patch dynamics across isolated mesophotic reefs. BioRxiv 2025. DOI: <https://doi.org/10.1101/2025.11.02.686126>
-
-Maloney, R. T., Ye A. Q., Saint Pre, S-K., Alisch, T., Zimmerman, D.M., Pittoors, N.C., and de Bivort, B.L. 2024. Drift in Individual Behavioral Phenotype as a Strategy for Unpredictable Worlds. eLife. DOI: [https://doi.org/10.7554/eLife.103585](https://doi.org/10.7554/eLife.103585)
-
-McCartin, L.J., Saso, E., Vohsen, S., Pittoors, N.C., Demetriades, P., McFadden, C., Quattrini, A., and Herrera, S. Nuclear eDNA metabarcoding primers for anthozoan coral biodiversity assessment. 2024. PeerJ. DOI: <https://doi.org/10.7717/peerj.18607>
-
-Herrera, S., Chadwick, W.W., Jackson, M.G., Konter, J., McCartin, L., Pittoors, N., Bushta, E., Merle, S.G. 2023. From basalt to biosphere: Early non-vent community succession on the erupting Vailulu'u deep seamount. Frontiers in Marine Science. 10. DOI: [https://doi.org/10.3389/fmars.2023.1110062](https://doi.org/10.3389/fmars.2023.1110062)
-
-McDermott, J.M., Parnell-Turner, R., Barreyre, T., Herrera, S., Downing, C., Pittoors, N.C., Pehr, K., Vohsen, S.A., Dowd, W.S., Wu, J., Marjanovic, M., Fornari, D. 2022. Discovery of active off-axis vents at 9º 54'N East Pacific Rise. Proceedings of the National Academy of Sciences. 119. [DOI: 10.1073/pnas.2205602119](https://www.pnas.org/doi/10.1073/pnas.2205602119)
-
-Maciejewski, M.F., Meyer, K.S., Wheeler, J.D., Anderson, E.J., Pittoors, N.C., Mullineaux, L.S. 2019. Helical swimming as an exploratory behavior in competent larvae of the eastern oyster larvae (Crassostrea virginica). Journal of Experimental Marine Biology and Ecology. 510: 86-94. [DOI: 10.1016/j.jembe.2018.10.007](https://www.sciencedirect.com/science/article/abs/pii/S0022098118302879)
-
-**In Preparation**
-
-McCartin, L.J., Vohsen, S.A., Wood, A. L., Horowitz, J., Oroszco-Juarbe, J.J., Pittoors, N.C., Morrissey, D., Vaga, C.F., Hansel, C.M., Collins, A.G., Quattrini, A.M., Herrera, S. Accounting for intra and intergenomic sequence variation in reference barcodes improves eDNA metabarcoding biodiversity assessment. Submitted for review in Molecular Ecology.
-
-Pittoors, N.C., Lopera-Garcia, L.F., Bracco, A., Quattrini, A.M, Herrera, S. Population connectivity and evidence of clonal structure in the mesophotic octocoral Swiftia exserta. In preparation. Target Journal: Frontiers in Marine Science.
+<span class="lbl">Funding:</span> The National Science Foundation
+{{% /qa %}}
 
 ## Research Expeditions
 

@@ -1,0 +1,4 @@
+<div class="qa-row">
+  <h2 class="qa-q">{{ .Get "q" }}</h2>
+  <div class="qa-a">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</div>

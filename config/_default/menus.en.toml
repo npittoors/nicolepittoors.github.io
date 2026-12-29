@@ -1,6 +1,6 @@
 [[main]]
   name = "Home"
-  url = "/"
+  pageRef = "/"
   weight = 5
 
 [[main]]

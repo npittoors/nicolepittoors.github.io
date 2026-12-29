@@ -1,0 +1,15 @@
+<div class="home-wrap">
+  <div class="home-grid">
+    <aside class="home-side">
+      <img class="home-photo nozoom" src="{{ "img/profile.jpg" | relURL }}" width="204" height="204" alt="{{ .Site.Params.Author.name }}" loading="eager">
+      <h1 class="home-name">{{ .Site.Params.Author.name }}, Ph.D.</h1>
+      <p class="home-role"><em>Postdoctoral Scientist</em><br>
+        Josephine Bay Paul Center for<br>Comparative Molecular Biology<br>and Evolution, Marine Biological Laboratory</p>
+      <p class="home-email">npittoors [at] mbl.edu</p>
+    </aside>
+    <section class="home-main">{{ .Content }}</section>
+  </div>
+  <div class="home-banner">
+    <img class="nozoom" src="{{ "img/corals-home.jpg" | relURL }}" alt="Illustration of deep-sea corals: a black coral with a brittle star, a bubblegum coral, a bamboo coral, and a red sea fan" width="2400" height="1200" loading="lazy">
+  </div>
+</div>

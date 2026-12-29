@@ -1,32 +1,20 @@
-/* Fonts: Jura for most text, Montserrat as the second font (self-hosted, SIL OFL) */
+/* Font: Space Grotesk everywhere (self-hosted, SIL OFL). The url is relative to the compiled
+   stylesheet (/css/...), so it also works when the site lives in a subfolder. */
 @font-face {
-  font-family: "Jura";
-  src: url("/fonts/jura-latin-wght-normal.woff2") format("woff2");
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
   font-weight: 300 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Montserrat";
-  src: url("/fonts/montserrat-latin-wght-normal.woff2") format("woff2");
-  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 :root {
-  --font-body: "Jura", ui-sans-serif, system-ui, sans-serif;
-  --font-accent: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-accent: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Jura for body text */
-body { font-family: var(--font-body); font-weight: 500; }
-
-/* Montserrat for headings, navigation and the site title */
-h1, h2, h3, h4, h5, h6,
-header nav, header a, .prose :where(h1,h2,h3,h4,h5,h6) {
-  font-family: var(--font-accent);
-}
+body { font-family: var(--font-body); font-weight: 400; }
+h1, h2, h3, h4, h5, h6, header nav, header a, .prose :where(h1,h2,h3,h4,h5,h6) { font-family: var(--font-body); }
 
 /* Looping scroll videos */
 video.scroll-video { width: 100%; height: auto; border-radius: 0.5rem; display: block; }
@@ -82,7 +70,7 @@ body { overflow-x: clip; }
 @media (max-width: 860px) { .qa-row { grid-template-columns: 1fr; gap: 1rem; } .qa-q { font-size: 1.5rem !important; } .qa-a { text-align: left; } }
 
 /* ---------- Typography tuning (Jura everywhere, tighter text) ---------- */
-h1, h2, h3, h4, h5, h6, .prose h1, .prose h2, .prose h3, .prose h4 { font-family: "Jura", system-ui, sans-serif !important; }
+h1, h2, h3, h4, h5, h6, .prose h1, .prose h2, .prose h3, .prose h4 { font-family: var(--font-body) !important; }
 .prose { font-size: 1rem; line-height: 1.5; letter-spacing: 0.02em; }
 .prose p { margin-top: 0.8rem; margin-bottom: 0.8rem; }
 .prose h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 0.6rem; }
@@ -91,3 +79,24 @@ h1, h2, h3, h4, h5, h6, .prose h1, .prose h2, .prose h3, .prose h4 { font-family
 .qa-q { font-size: 1.5rem !important; line-height: 1.25; letter-spacing: 0.02em; }
 .qa-a { font-size: 1rem; line-height: 1.5; letter-spacing: 0.02em; }
 .qa-a p { margin: 0 0 0.9rem 0; }
+
+/* ---------- Photo mosaic ---------- */
+.mosaic { margin: 0 0 3rem 0; display: flex; flex-direction: column; gap: 6px; }
+.mosaic-row { display: flex; gap: 6px; }
+.mosaic-row figure { margin: 0; min-width: 0; }
+.mosaic-row img { width: 100%; height: auto; display: block; margin: 0 !important; border-radius: 0; }
+@media (max-width: 600px) { .mosaic, .mosaic-row { gap: 3px; } }
+
+/* ---------- Page titles (Research, Publications, Illustration...) ---------- */
+main h1:not(.home-name) { font-size: 3.4rem !important; line-height: 1.1; letter-spacing: 0.04em; font-weight: 500; margin-bottom: 2rem; }
+@media (max-width: 600px) { main h1:not(.home-name) { font-size: 2.4rem !important; } }
+
+/* ---------- Illustration page ---------- */
+.sec-title { text-align: center; text-transform: uppercase; letter-spacing: 0.3em; font-weight: 400 !important; font-size: 1.5rem !important; color: rgb(var(--color-secondary-500)) !important; margin: 4.5rem 0 2rem 0 !important; }
+.art { margin: 0 auto 2rem auto; text-align: center; }
+.art img { display: inline-block; max-width: 100%; height: auto; margin: 0 auto !important; }
+.art figcaption { font-size: 0.9rem; line-height: 1.5; letter-spacing: 0.02em; margin-top: 0.8rem; color: rgb(var(--color-neutral-300)); }
+.art-row { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; align-items: center; margin-bottom: 2rem; }
+.art-row .art { margin: 0; flex: 1 1 14rem; max-width: 22rem; }
+.art-row.wide .art { max-width: 30rem; }
+.center-text { text-align: center; }

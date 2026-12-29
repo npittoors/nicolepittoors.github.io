@@ -1,0 +1,2 @@
+{{- /* Puts several {{< art >}} side by side (wraps on small screens). Add wide="true" for larger items. */ -}}
+<div class="art-row{{ if .Get "wide" }} wide{{ end }}">{{ .Inner }}</div>

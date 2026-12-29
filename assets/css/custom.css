@@ -1,0 +1,32 @@
+/* Fonts: Jura for most text, Montserrat as the second font (self-hosted, SIL OFL) */
+@font-face {
+  font-family: "Jura";
+  src: url("/fonts/jura-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-body: "Jura", ui-sans-serif, system-ui, sans-serif;
+  --font-accent: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Jura for body text */
+body { font-family: var(--font-body); font-weight: 500; }
+
+/* Montserrat for headings, navigation and the site title */
+h1, h2, h3, h4, h5, h6,
+header nav, header a, .prose :where(h1,h2,h3,h4,h5,h6) {
+  font-family: var(--font-accent);
+}
+
+/* Looping scroll videos */
+video.scroll-video { width: 100%; height: auto; border-radius: 0.5rem; display: block; }

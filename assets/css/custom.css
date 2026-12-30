@@ -29,7 +29,7 @@ body { overflow-x: clip; }
   align-items: start;
   padding-top: 1.5rem;
 }
-.home-photo { width: 12.75rem; height: 12.75rem; border-radius: 9999px; object-fit: cover; display: block; margin: 0 0 1rem 0; }
+.home-photo { width: 20rem; height: 20rem; border-radius: 9999px; object-fit: cover; display: block; margin: 0 0 1rem 0; }
 .home-name { font-family: var(--font-body); font-weight: 500; font-size: 1rem; letter-spacing: 0.06em; margin: 0 0 1.2rem 0; color: rgb(var(--color-primary-500)); }
 .home-role, .home-email { font-size: 1rem; line-height: 1.55; letter-spacing: 0.05em; margin: 0 0 1.1rem 0; color: rgb(var(--color-neutral)); }
 

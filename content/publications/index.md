@@ -5,6 +5,8 @@ layout: "simple"
 
 [Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)
 
+{{< loopvideo src="videos/limpets.mp4" caption="Hydrothermal vent limpets" >}}
+
 ## Peer-Reviewed and Pre-Prints
 
 ### 2026

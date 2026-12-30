@@ -3,9 +3,10 @@ title: "Publications"
 layout: "simple"
 ---
 
-[Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)
+[Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)  
+[GitHub](https://github.com/npittoors)
 
-{{< loopvideo src="videos/limpets.mp4" caption="Hydrothermal vent limpets" >}}
+{{< loopvideo src="videos/limpets.mp4" width="11rem" caption="Hydrothermal vent limpets" >}}
 
 ## Peer-Reviewed and Pre-Prints
 

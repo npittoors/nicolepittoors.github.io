@@ -35,9 +35,9 @@ body { overflow-x: clip; }
 
 .home-main { font-family: var(--font-body); letter-spacing: 0.04em; }
 .home-main p { margin: 0 0 1.6rem 0; }
-.home-main p:nth-of-type(1) { font-size: 2.1rem; line-height: 1.3; font-weight: 500; color: rgb(var(--color-neutral)); }
-.home-main p:nth-of-type(2) { font-size: 1.5rem; line-height: 1.55; font-weight: 400; color: rgb(var(--color-primary-400)); }
-.home-main p:nth-of-type(3) { font-size: 1.3rem; line-height: 1.7; font-weight: 400; color: rgb(var(--color-neutral)); }
+.home-main p:nth-of-type(1) { font-size: 1.5rem; line-height: 1.3; font-weight: 500; color: rgb(var(--color-neutral)); }
+.home-main p:nth-of-type(2) { font-size: 1rem; line-height: 1.55; font-weight: 400; color: rgb(var(--color-primary-400)); }
+.home-main p:nth-of-type(3) { font-size: 1rem; line-height: 1.55; font-weight: 400; color: rgb(var(--color-neutral)); }
 
 /* Coral banner runs edge to edge across the bottom */
 .home-banner { width: 100vw; margin: 0.5rem 0 0 calc(50% - 50vw); line-height: 0; }
@@ -51,9 +51,7 @@ body { overflow-x: clip; }
 @media (max-width: 860px) {
   .home-grid { grid-template-columns: 1fr; gap: 1.5rem; text-align: center; }
   .home-photo { margin-left: auto; margin-right: auto; }
-  .home-main p:nth-of-type(1) { font-size: 1.6rem; }
-  .home-main p:nth-of-type(2) { font-size: 1.25rem; }
-  .home-main p:nth-of-type(3) { font-size: 1.1rem; }
+  .home-main p:nth-of-type(1) { font-size: 1.35rem; }
 }
 
 /* Hide the site title in the header (the Home link takes its place) */
@@ -100,3 +98,7 @@ main h1:not(.home-name) { font-size: 3.4rem !important; line-height: 1.1; letter
 .art-row .art { margin: 0; flex: 1 1 14rem; max-width: 22rem; }
 .art-row.wide .art { max-width: 30rem; }
 .center-text { text-align: center; }
+
+/* ---------- Publications: orange headings and years ---------- */
+.prose h2, .prose h3, .prose h4 { color: rgb(var(--color-secondary-500)) !important; }
+.prose h3 { font-weight: 400; }

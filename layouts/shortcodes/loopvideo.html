@@ -1,6 +1,6 @@
 {{- $src := .Get "src" -}}
 {{- $poster := .Get "poster" -}}
-<figure class="my-6">
+<figure class="my-6"{{ with .Get "width" }} style="max-width: {{ . }}; margin-left: auto; margin-right: auto"{{ end }}>
   <video class="scroll-video" muted loop playsinline preload="metadata"{{ with $poster }} poster="{{ . | relURL }}"{{ end }}>
     <source src="{{ $src | relURL }}" type="video/mp4">
   </video>

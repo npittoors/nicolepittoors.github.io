@@ -42,7 +42,17 @@ A key component of this work involves expanding the reference barcode library fo
 <span class="lbl">Funding:</span> The National Science Foundation
 {{% /qa %}}
 
-### Research Expeditions
+{{% qa q="Funding and Awards" %}}
+
+<span class="lbl">2026</span> Lehigh University College of Arts and Sciences Dean's Dissertation Award
+<span class="lbl">2026</span> Lehigh University Department of Biological Sciences Thorne Fellowship
+<span class="lbl">2024</span> Lehigh University Department of Biological Sciences Nemes Fellowship
+<span class="lbl">2021</span> National Science Foundation Graduate Research Fellowship
+<span class="lbl">2021</span> Deep Sea Biology Society Cruise Bursaries Award
+
+{{% /qa %}}
+
+{{% qa q="Research Expeditions" %}}
 {{< mosaic dir="gallery" rows="3,2" >}}
 
 ### 2024 

@@ -42,19 +42,23 @@ A key component of this work involves expanding the reference barcode library fo
 <span class="lbl">Funding:</span> The National Science Foundation
 {{% /qa %}}
 
+{{< mosaic dir="gallery" rows="3,2" >}}
+
 {{% qa q="Funding and Awards" %}}
 
 <span class="lbl">2026</span> Lehigh University College of Arts and Sciences Dean's Dissertation Award
+
 <span class="lbl">2026</span> Lehigh University Department of Biological Sciences Thorne Fellowship
+
 <span class="lbl">2024</span> Lehigh University Department of Biological Sciences Nemes Fellowship
+
 <span class="lbl">2021</span> National Science Foundation Graduate Research Fellowship
+
 <span class="lbl">2021</span> Deep Sea Biology Society Cruise Bursaries Award
 
 {{% /qa %}}
 
 {{% qa q="Research Expeditions" %}}
-{{< mosaic dir="gallery" rows="3,2" >}}
-
 ### 2024 
 R/V Atlantis. HOV Alvin. AUV Sentry. AT50-21. Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 3. East Pacific Rise 9º 50'N, Pacific Ocean. Starboard Observer on HOV Alvin dive AL5237, Port Observer on dive AL5241. 34 days.
 
@@ -69,3 +73,5 @@ R/V Atlantis. HOV Alvin. AUV Sentry. AT50-07. Monitoring hydrothermal fluid orig
 R/V Point Sur. ROV Global Explorer. ConnectivitY of CoraL Ecosystems (CYCLE). U.S. Gulf of Mexico. 13 Days.
 
 R/V Roger Revelle. ROV Jason. AUV Sentry. RR2102: Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 1. East Pacific Rise 9º 50'N, Pacific Ocean. 39 days.
+
+{{% /qa %}}

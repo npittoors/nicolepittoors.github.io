@@ -59,17 +59,19 @@ A key component of this work involves expanding the reference barcode library fo
 {{% /qa %}}
 
 {{% qa q="Research Expeditions" %}}
-### 2024 
+
+<h3>2024</h3>
+
 R/V Atlantis. HOV Alvin. AUV Sentry. AT50-21. Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 3. East Pacific Rise 9º 50'N, Pacific Ocean. Starboard Observer on HOV Alvin dive AL5237, Port Observer on dive AL5241. 34 days.
 
-### 2023 
+<h3>2023</h3>
 R/V Falkor (too). ROV SuBastian. FKt230812. [Hydrothermal Vents of the Western Galapagos](https://schmidtocean.org/cruise/hydrothermal-vents-of-the-galapagos/). Galapagos. 30 days. ROV Watch Leader.
 
 R/V Falkor (too). ROV SuBastian. FKt230417. [Health Diagnostics of Deep-Sea Corals](https://schmidtocean.org/cruise/health-diagnostics-of-deep-sea-coral/). Puerto Rico. 19 days.
 
 R/V Atlantis. HOV Alvin. AUV Sentry. AT50-07. Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 2. East Pacific Rise 9º 50'N, Pacific Ocean. Starboard observer on HOV Alvin dive AL5147. 29 days.
 
-### 2021
+<h3>2021</h3>
 R/V Point Sur. ROV Global Explorer. ConnectivitY of CoraL Ecosystems (CYCLE). U.S. Gulf of Mexico. 13 Days.
 
 R/V Roger Revelle. ROV Jason. AUV Sentry. RR2102: Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 1. East Pacific Rise 9º 50'N, Pacific Ocean. 39 days.

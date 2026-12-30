@@ -19,7 +19,7 @@ layout: "simple"
 
 {{< artrow >}}
 {{< art src="img/illustrations/10_Lophelia.png"  h="17rem" >}}
-{{< art src="img/illustrations/11_phronima.png"  h="17rem" >}}
+{{< art src="img/illustrations/11_phronima.png"  h="20rem" >}}
 {{< /artrow >}}
 
 {{< art src="img/illustrations/05_Coral_compilationtranpW.png"  width="44rem" >}}
@@ -27,8 +27,8 @@ layout: "simple"
 {{< art src="img/illustrations/06_vent_fauna.png" caption="Sticker designs commissioned by the 7th International Symposium on Chemosynthetic-Based Ecosystems" width="44rem" >}}
 
 {{< artrow >}}
-{{< art src="img/illustrations/08_AlvinVents.png"  h="14rem" >}}
-{{< art src="img/illustrations/09_DeepCoralCir.png"  h="14rem" >}}
+{{< art src="img/illustrations/08_AlvinVents.png"  h="20rem" >}}
+{{< art src="img/illustrations/09_DeepCoralCir.png"  h="20rem" >}}
 {{< /artrow >}}
 
-{{< art src="img/illustrations/07_cnidofest.png"  width="26rem" >}}
+{{< art src="img/illustrations/07_cnidofest.png"  width="36rem" >}}

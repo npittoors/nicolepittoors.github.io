@@ -1,5 +1,4 @@
 ---
-title: "Research"
 layout: "simple"
 ---
 {{< loopvideo src="videos/ARMSinsituSm_cropped.mp4" >}}
@@ -56,7 +55,7 @@ R/V Falkor (too). ROV SuBastian. FKt230417. [Health Diagnostics of Deep-Sea Cora
 
 R/V Atlantis. HOV Alvin. AUV Sentry. AT50-07. Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 2. East Pacific Rise 9º 50'N, Pacific Ocean. Starboard observer on HOV Alvin dive AL5147. 29 days.
 
-###2021
+### 2021
 R/V Point Sur. ROV Global Explorer. ConnectivitY of CoraL Ecosystems (CYCLE). U.S. Gulf of Mexico. 13 Days.
 
 R/V Roger Revelle. ROV Jason. AUV Sentry. RR2102: Monitoring hydrothermal fluid origin, crustal permeability and seafloor morphology. Leg 1. East Pacific Rise 9º 50'N, Pacific Ocean. 39 days.

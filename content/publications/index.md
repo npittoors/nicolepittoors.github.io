@@ -1,8 +1,7 @@
 ---
-title: "Publications"
 layout: "simple"
 ---
-{{< loopvideo src="videos/limpets.mp4" width="40rem" caption="Hydrothermal vent limpets" >}}
+{{< loopvideo src="videos/limpets.mp4" width="40rem" >}}
 ## Peer-Reviewed and Pre-Prints
 
 ### 2026

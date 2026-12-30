@@ -94,9 +94,8 @@ main h1:not(.home-name) { font-size: 3.4rem !important; line-height: 1.1; letter
 .art { margin: 0 auto 2rem auto; text-align: center; }
 .art img { display: inline-block; max-width: 100%; height: auto; margin: 0 auto !important; }
 .art figcaption { font-size: 0.9rem; line-height: 1.5; letter-spacing: 0.02em; margin-top: 0.8rem; color: rgb(var(--color-neutral-300)); }
-.art-row { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; align-items: center; margin-bottom: 2rem; }
-.art-row .art { margin: 0; flex: 1 1 14rem; max-width: 22rem; }
-.art-row.wide .art { max-width: 30rem; }
+.art-row { display: flex; flex-wrap: wrap; gap: 3rem; justify-content: center; align-items: center; margin-bottom: 2rem; }
+.art-row .art { margin: 0; flex: 0 1 auto; }
 .center-text { text-align: center; }
 
 /* ---------- Publications: orange headings and years ---------- */

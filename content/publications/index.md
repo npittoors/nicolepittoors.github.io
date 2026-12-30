@@ -2,12 +2,7 @@
 title: "Publications"
 layout: "simple"
 ---
-
-[Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)  
-[GitHub](https://github.com/npittoors)
-
-{{< loopvideo src="videos/limpets.mp4" width="11rem" caption="Hydrothermal vent limpets" >}}
-
+{{< loopvideo src="videos/limpets.mp4" width="40rem" caption="Hydrothermal vent limpets" >}}
 ## Peer-Reviewed and Pre-Prints
 
 ### 2026
@@ -41,3 +36,6 @@ Maciejewski, M.F., Meyer, K.S., Wheeler, J.D., Anderson, E.J., Pittoors, N.C., M
 ## In Preparation
 
 Pittoors, N.C., Al-Shaer, L., Linde, H., Johnstone, J., Layden, M., Herrera, S. Epigenetic sex determination and conserved sex-linked genes in the mesophotic octocoral *Swiftia exserta*.
+
+[Google Scholar](https://scholar.google.com/citations?user=aHn3qJoAAAAJ&hl=en)  
+[GitHub](https://github.com/npittoors)

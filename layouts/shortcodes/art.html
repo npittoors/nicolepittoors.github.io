@@ -1,6 +1,6 @@
-{{- /* One illustration. Usage: {{< art src="img/illustrations/file.png" alt="..." caption="..." width="60%" >}}
-   caption may contain links (markdown). */ -}}
+{{- /* One illustration. Usage: {{< art src="img/illustrations/file.png" alt="..." caption="..." width="30rem" h="12rem" >}}
+   width = maximum width of the figure. h = fixed picture height (use in rows so pictures match in height). */ -}}
 <figure class="art"{{ with .Get "width" }} style="max-width: {{ . }}; margin-left: auto; margin-right: auto"{{ end }}>
-  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">
+  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy"{{ with .Get "h" }} style="height: {{ . }}; width: auto; max-width: 100%; object-fit: contain"{{ end }}>
   {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end -}}
 </figure>
